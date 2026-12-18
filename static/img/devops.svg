@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- DevOps: an infinity loop from blue (dev) to orange (ops) -->
+  <defs>
+    <linearGradient id="devops-gradient" x1="4" y1="0" x2="124" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0ea5e9" />
+      <stop offset="0.5" stop-color="#8b5cf6" />
+      <stop offset="1" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+  <path d="M64 64C82 36 114 32 114 64S82 92 64 64 14 32 14 64 46 92 64 64Z"
+        fill="none" stroke="url(#devops-gradient)" stroke-width="18" stroke-linejoin="round" />
+</svg>

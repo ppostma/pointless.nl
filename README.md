@@ -25,3 +25,7 @@ hugo deploy                  # upload to S3 and invalidate the CloudFront cache
 ```
 
 `hugo deploy` doesn't build the site, so always run `hugo` first. It also removes files from the bucket that are no longer in `public/`.
+
+## License
+
+The code is available under the [MIT License](LICENSE). This doesn't cover the photos and texts, which are © Peter Postma, or the icons, which keep their own licenses: [Font Awesome Free](https://fontawesome.com/license/free) and [Devicon](https://github.com/devicons/devicon/blob/master/LICENSE).

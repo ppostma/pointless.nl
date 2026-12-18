@@ -14,7 +14,7 @@
 
 [[list]]
     name = "DevOps"
-    icon = "/img/devops.png"
+    icon = "/img/devops.svg"
     text = """
       I like automating things, so that a deployment is quick and nothing to worry about. I enjoy tinkering with pipelines, containers, orchestration, monitoring and everything else that comes with running software in the cloud.
     """
