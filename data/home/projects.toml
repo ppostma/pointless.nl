@@ -1,0 +1,29 @@
+[[list]]
+    title = "Bartop Arcade"
+    image = "/img/projects/arcade.jpg"
+    url = "https://photos.app.goo.gl/SwEfamiZUN1BEkHQA"
+    text = """
+        A bartop arcade cabinet build, powered by a Raspberry Pi 3 model B running RetroPie.
+
+        Updated in 2024: Raspberry Pi 4, SSD, new marquee light and updated software. Also mounted it to the wall.
+    """
+
+[[list]]
+    title = "Home Automation"
+    image = "/img/projects/home-automation.jpg"
+    url = "https://github.com/ppostma/milight-v6-api"
+    text = """
+        A Raspberry Pi that switches the lights in and around the house: automatically at sunrise and sunset, or from a small web app on my phone. It also keeps track of temperatures and energy use.
+
+        Along the way I wrote [milight-v6](https://github.com/ppostma/milight-v6-api), a Ruby gem for MiLight lights.
+    """
+
+[[list]]
+    title = "Open Source"
+    image = "/img/projects/code.jpg"
+    url = "https://github.com/ppostma"
+    text = """
+        Most of my open source code is on [GitHub](https://github.com/ppostma), including Ruby gems like [smart_paginate](https://github.com/ppostma/smart_paginate).
+
+        Older projects and code, from before 2010, are in my [archive](https://github.com/ppostma/archive).
+    """

@@ -1,0 +1,68 @@
+<div class="hero"{{ with site.Params.mainbg }} style="background-image: url('{{ ((resources.Get .).Process "webp q80").RelPermalink }}');"{{ end }}>
+  <div class="wave"></div>
+  <div class="wave"></div>
+  <div class="wave"></div>
+  <div class="wave"></div>
+</div>
+{{ $data := hugo.Data.home }}
+<main class="content">
+  <section id="about" class="about">
+    <div>
+      <h2 class="section-title">About Me</h2>
+      <div class="social-links">
+        {{ range $data.about.link }}
+        <a href="{{ .url }}" target="_blank" aria-label="{{ .name }}">{{ (resources.Get (printf "icons/%s.svg" .icon)).Content | replaceRE "<svg " "<svg aria-hidden=\"true\" " | safeHTML }}</a>{{ end }}
+      </div>
+    </div>
+    <div>
+      {{ with $data.about.title }}<h3 class="about-title">{{ . }}</h3>{{ end }}
+      {{ with $data.about.text }}<div class="about-text">{{ partial "text.html" . }}</div>{{ end }}
+    </div>
+  </section>
+  {{ if $data.skills.list }}
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="cards">
+      {{ range $data.skills.list }}
+      <div class="card">
+        <div class="card-header">
+          <img src="{{ .icon }}" alt="" class="card-icon" />
+          <h3 class="card-title">{{ .name }}</h3>
+        </div>
+        <div class="card-body">
+          {{ partial "text.html" .text }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+  {{ if $data.projects.list }}
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="cards">
+      {{ range $data.projects.list }}
+      <div class="card">
+        <a href="{{ .url }}" target="_blank">
+          {{ $image := resources.Get .image }}
+          {{ $small := $image.Fill "480x240 webp Center" }}
+          {{ $medium := $image.Fill "832x416 webp Center" }}
+          {{ $large := $image.Fill "1472x736 webp Center" }}
+          <img
+            src="{{ $medium.RelPermalink }}"
+            srcset="{{ $small.RelPermalink }} 480w, {{ $medium.RelPermalink }} 832w, {{ $large.RelPermalink }} 1472w"
+            sizes="(width >= 1024px) 416px, (width >= 768px) 50vw, 100vw"
+            alt="{{ .title }}"
+            class="card-image"
+          />
+        </a>
+        <div class="card-body">
+          <h3 class="card-title">{{ .title }}</h3>
+          {{ partial "text.html" .text }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+</main>

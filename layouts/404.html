@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+  <head>
+    {{ partial "head.html" . }}
+  </head>
+  <body class="page-not-found">
+    <main class="not-found">
+      <div class="not-found-code">404</div>
+      <h1 class="section-title">Page not found</h1>
+      <p>Sorry, this page doesn't exist (anymore).<br>
+        <a href="{{ site.Home.RelPermalink }}">Go to the homepage</a></p>
+    </main>
+    {{ partial "footer.html" . }}
+  </body>
+</html>

@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <h1 class="logo"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></h1>
+  <button type="button" class="menu-button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="icon-open" d="M3 6h18M3 12h18M3 18h18" />
+      <path class="icon-close" d="M5 5l14 14M19 5L5 19" />
+    </svg>
+  </button>
+  <ul id="menu">
+    {{ range site.Menus.main }}
+    <li>
+      <a href="{{ .URL }}">{{ .Name }}</a>
+    </li>
+    {{ end }}
+  </ul>
+</nav>

@@ -1,0 +1,2 @@
+{{- /* Renders a text from data/home/ as Markdown, without the indentation it has in the TOML file. */ -}}
+{{- site.Home.RenderString (dict "display" "block") (. | replaceRE `(?m)^[ \t]+` "" | strings.TrimSpace) -}}

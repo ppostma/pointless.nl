@@ -1,0 +1,19 @@
+title = "pointless.nl"
+
+text = """
+  Hi, I'm Peter Postma. I'm a software engineer by profession, but I love building things in general.
+  Here you'll find some of the projects I've been working on.
+"""
+
+[[link]]
+  name = "GitHub"
+  icon = "github"
+  url = "https://github.com/ppostma"
+[[link]]
+  name = "LinkedIn"
+  icon = "linkedin"
+  url = "https://www.linkedin.com/in/ppostma"
+[[link]]
+  name = "Instagram"
+  icon = "instagram"
+  url = "https://instagram.com/p_postma"

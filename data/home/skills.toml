@@ -1,0 +1,20 @@
+[[list]]
+    name = "Ruby"
+    icon = "/img/vendor/devicon/ruby/ruby-original.svg"
+    text = """
+      Ruby is my favourite programming language, and I use it for almost everything. Mostly that means web applications in Ruby on Rails, but I also like writing standalone applications and libraries in plain Ruby. I'm also an open source advocate, and share my own code on GitHub when I can.
+    """
+
+[[list]]
+    name = "Amazon Web Services"
+    icon = "/img/vendor/devicon/amazonwebservices/amazonwebservices-original.svg"
+    text = """
+      I've used a lot of AWS over the years, from managing EC2 instances to building serverless applications with Lambda. I enjoy designing solutions that fit together well and keeping them running reliably.
+    """
+
+[[list]]
+    name = "DevOps"
+    icon = "/img/devops.png"
+    text = """
+      I like automating things, so that a deployment is quick and nothing to worry about. I enjoy tinkering with pipelines, containers, orchestration, monitoring and everything else that comes with running software in the cloud.
+    """
